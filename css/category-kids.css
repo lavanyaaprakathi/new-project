@@ -1,0 +1,48 @@
+/* Kids — bright, rounded, playful */
+.category-kids {
+  background: linear-gradient(180deg, #fff9e6 0%, #e8f8f5 50%, #fef3e2 100%);
+}
+
+.category-kids .section-header h2 {
+  color: #e67e22;
+  text-shadow: 2px 2px 0 #f9e79f;
+}
+
+.category-kids .product-card {
+  background: #fff;
+  border-radius: 24px;
+  border: 3px dashed #f39c12;
+  box-shadow: 6px 6px 0 #3498db;
+}
+
+.category-kids .product-card:hover {
+  transform: translateY(-6px) rotate(-1deg);
+  box-shadow: 8px 8px 0 #e74c3c;
+}
+
+.category-kids .product-image {
+  background: linear-gradient(135deg, #a8e6cf 0%, #ffd3b6 50%, #ffaaa5 100%);
+  border-radius: 20px 20px 0 0;
+}
+
+.category-kids .product-info h3 {
+  color: #2c3e50;
+  font-weight: 700;
+}
+
+.category-kids .product-info .price {
+  color: #e74c3c;
+  font-size: 1.25rem;
+}
+
+.category-kids .btn-add {
+  border-radius: 999px;
+  border-color: #e74c3c;
+  color: #e74c3c;
+  background: #fff9e6;
+}
+
+.category-kids .btn-add:hover {
+  background: #e74c3c;
+  color: #fff;
+}

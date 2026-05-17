@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Checkout — Elegance Dress Shop</title>
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/checkout.css">
+</head>
+<body class="checkout-page">
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="logo">Elegance<span>Dress</span></a>
+      <nav class="main-nav">
+        <a href="cart.html" class="cart-link">Cart <span id="cart-count" class="cart-badge">0</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <p class="page-back"><a href="cart.html">← Back to cart</a></p>
+
+  <form id="checkout-form" class="checkout-layout">
+    <div class="checkout-panel">
+      <h2>Delivery Details</h2>
+      <div class="form-group">
+        <label for="name">Full Name *</label>
+        <input type="text" id="name" name="name" required placeholder="Your name">
+      </div>
+      <div class="form-row">
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="you@email.com">
+        </div>
+        <div class="form-group">
+          <label for="phone">Phone *</label>
+          <input type="tel" id="phone" name="phone" required placeholder="10-digit mobile">
+        </div>
+      </div>
+      <div class="form-group">
+        <label for="address">Address *</label>
+        <textarea id="address" name="address" rows="3" required placeholder="Street, building, area"></textarea>
+      </div>
+      <div class="form-row">
+        <div class="form-group">
+          <label for="city">City *</label>
+          <input type="text" id="city" name="city" required>
+        </div>
+        <div class="form-group">
+          <label for="pincode">Pincode *</label>
+          <input type="text" id="pincode" name="pincode" required pattern="[0-9]{6}" maxlength="6">
+        </div>
+      </div>
+
+      <h2 style="margin-top:2rem;">Payment Method</h2>
+      <div class="payment-methods">
+        <div class="payment-option">
+          <input type="radio" name="payment" id="pay-online" value="online" checked>
+          <label for="pay-online">
+            <span class="payment-icon">💳</span>
+            <div>
+              <strong>Online Payment</strong>
+              <span>Credit / Debit card, UPI, Net banking</span>
+            </div>
+          </label>
+        </div>
+        <div class="payment-option">
+          <input type="radio" name="payment" id="pay-offline" value="offline">
+          <label for="pay-offline">
+            <span class="payment-icon">💵</span>
+            <div>
+              <strong>Offline Payment</strong>
+              <span>Cash on Delivery (COD)</span>
+            </div>
+          </label>
+        </div>
+      </div>
+
+      <div id="online-fields" class="online-fields visible">
+        <div class="form-group">
+          <label for="cardNumber">Card Number</label>
+          <input type="text" id="cardNumber" name="cardNumber" placeholder="1234 5678 9012 3456" maxlength="19">
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="expiry">Expiry</label>
+            <input type="text" id="expiry" name="expiry" placeholder="MM/YY" maxlength="5">
+          </div>
+          <div class="form-group">
+            <label for="cvv">CVV</label>
+            <input type="password" id="cvv" name="cvv" placeholder="***" maxlength="4">
+          </div>
+        </div>
+      </div>
+
+      <div id="offline-note" class="offline-note">
+        Pay with cash when your order is delivered. Please keep exact change ready.
+      </div>
+
+      <button type="submit" class="btn btn-primary btn-pay">Place Order & View Bill</button>
+    </div>
+
+    <div class="checkout-panel">
+      <h2>Order Summary</h2>
+      <ul class="order-summary-list" id="order-summary"></ul>
+      <div class="summary-totals">
+        <div class="summary-row"><span>Subtotal</span><span id="summary-subtotal">₹0</span></div>
+        <div class="summary-row"><span>Tax (5%)</span><span id="summary-tax">₹0</span></div>
+        <div class="summary-row"><span>Shipping</span><span id="summary-shipping">₹0</span></div>
+        <div class="summary-row grand"><span>Total</span><span id="summary-total">₹0</span></div>
+      </div>
+    </div>
+  </form>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Elegance Dress Shop. All rights reserved.</p>
+  </footer>
+
+  <script src="js/products.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/checkout.js"></script>
+</body>
+</html>

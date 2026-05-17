@@ -1,0 +1,36 @@
+/* Women — soft rose & cream palette, serif accents */
+.category-women {
+  background: linear-gradient(180deg, #fff5f7 0%, #faf9f7 100%);
+}
+
+.category-women .section-header h2 {
+  color: #8b3a52;
+}
+
+.category-women .product-card {
+  background: #fff;
+  box-shadow: var(--shadow-sm);
+  border: 1px solid rgba(196, 92, 122, 0.12);
+}
+
+.category-women .product-card:hover {
+  box-shadow: 0 12px 32px rgba(196, 92, 122, 0.18);
+}
+
+.category-women .product-image {
+  background: linear-gradient(145deg, #fce4ec 0%, #f8bbd9 100%);
+}
+
+.category-women .product-info .price {
+  color: #c45c7a;
+}
+
+.category-women .btn-add {
+  border-color: #c45c7a;
+  color: #c45c7a;
+}
+
+.category-women .btn-add:hover {
+  background: #c45c7a;
+  color: #fff;
+}

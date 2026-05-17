@@ -1,0 +1,166 @@
+/* Bill / Invoice — print-friendly receipt */
+body.bill-page {
+  background: #e8e8e8;
+  padding: 2rem 1rem;
+}
+
+.bill-actions {
+  max-width: 700px;
+  margin: 0 auto 1rem;
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.bill-actions .btn {
+  flex: 1;
+  min-width: 140px;
+}
+
+.invoice {
+  max-width: 700px;
+  margin: 0 auto;
+  background: #fff;
+  padding: 2.5rem;
+  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.12);
+  font-size: 0.95rem;
+}
+
+.invoice-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 2rem;
+  padding-bottom: 1.5rem;
+  border-bottom: 3px double #1a1a1a;
+}
+
+.invoice-brand h1 {
+  font-family: var(--font-display);
+  font-size: 2rem;
+  margin-bottom: 0.25rem;
+}
+
+.invoice-brand p {
+  font-size: 0.85rem;
+  opacity: 0.7;
+}
+
+.invoice-meta {
+  text-align: right;
+}
+
+.invoice-meta .bill-no {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #c45c7a;
+}
+
+.invoice-meta p {
+  margin-top: 0.35rem;
+  font-size: 0.9rem;
+}
+
+.invoice-parties {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+  margin-bottom: 2rem;
+}
+
+.invoice-parties h3 {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  margin-bottom: 0.5rem;
+  opacity: 0.6;
+}
+
+.invoice-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 1.5rem;
+}
+
+.invoice-table th,
+.invoice-table td {
+  padding: 0.75rem;
+  text-align: left;
+  border-bottom: 1px solid #eee;
+}
+
+.invoice-table th {
+  background: #faf9f7;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+}
+
+.invoice-table .text-right {
+  text-align: right;
+}
+
+.invoice-totals {
+  margin-left: auto;
+  width: 280px;
+}
+
+.invoice-totals .row {
+  display: flex;
+  justify-content: space-between;
+  padding: 0.4rem 0;
+}
+
+.invoice-totals .row.grand {
+  font-size: 1.25rem;
+  font-weight: 700;
+  border-top: 2px solid #1a1a1a;
+  margin-top: 0.5rem;
+  padding-top: 0.75rem;
+  color: #c45c7a;
+}
+
+.payment-badge {
+  display: inline-block;
+  padding: 0.35rem 0.75rem;
+  border-radius: 6px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  margin-top: 1rem;
+}
+
+.payment-badge.online {
+  background: #d4edda;
+  color: #155724;
+}
+
+.payment-badge.offline {
+  background: #fff3cd;
+  color: #856404;
+}
+
+.invoice-footer {
+  margin-top: 2rem;
+  padding-top: 1rem;
+  border-top: 1px dashed #ccc;
+  text-align: center;
+  font-size: 0.85rem;
+  opacity: 0.75;
+}
+
+@media print {
+  body.bill-page {
+    background: #fff;
+    padding: 0;
+  }
+
+  .bill-actions,
+  .site-header,
+  .site-footer {
+    display: none !important;
+  }
+
+  .invoice {
+    box-shadow: none;
+    max-width: 100%;
+  }
+}
